@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1a1a3d, #050510);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+} 
+
+.title {
+  font-size: 38px;
+  margin-top: 25px;
+  color: #0f1cca;
+  text-shadow:
+    0 0 5px #ece7d9,
+    0 0 15px #ece7d9,
+    0 0 30px #ece7d9;
+}
+
+.screen {  
+  width:40%;
+  margin: auto;
+  padding: 10px;
+  border-radius: 15px;
+  background: black;
+  border: 7px solid #c0bbaf;
+  box-shadow: 0 0 25px #ece7d9;
+  
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+.buttons button {
+  background: #eb412b;
+  border: none;
+  padding: 12px 26px;
+  margin: 8px;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #000;
+  font-weight: 600;
+  box-shadow: 0 0 15px #ece7d9;
+}
+
+.buttons button:hover {
+  background: #982b1c;
+  box-shadow: 0 0 20px #ece7d9;
+}
+
+.welcome {
+  margin-top: 18px;
+  font-size: 25px;
+  color: #2631ca;
+  text-shadow: 0 0 12px #ece7d9;
+}
